@@ -1,0 +1,136 @@
+order_id,date,product_name,quantity
+293-14-5062,2022-05-12,Beef Ground Medium,63
+779-50-9916,2022-05-03,Pan Grease,47
+689-79-8179,2022-05-03,"Loaf Pan - 2 Lb, Foil",52
+589-30-1996,2022-05-02,"Pork - Chop, Frenched",47
+215-94-1071,2022-05-13,Lobster - Cooked,74
+510-12-9992,2022-05-07,Dish Towel,48
+254-28-9423,2022-05-07,Potatoes - Yukon Gold 5 Oz,5
+657-01-0288,2022-05-09,Allspice - Jamaican,23
+232-22-6992,2022-05-05,"Bread - Dark Rye, Loaf",71
+117-40-3307,2022-05-04,Pork - Caul Fat,68
+208-47-6020,2022-05-03,Island Oasis - Peach Daiquiri,92
+319-87-0556,2022-05-10,Milk - Skim,42
+850-65-4623,2022-05-09,Soup - Chicken And Wild Rice,87
+124-27-8683,2022-05-05,Eggplant Italian,53
+417-68-6812,2022-05-10,Pancetta,15
+168-22-3332,2022-05-06,Carbonated Water - Wildberry,26
+580-38-8406,2022-05-03,Pie Filling - Pumpkin,22
+456-20-4513,2022-05-02,Mace Ground,57
+619-69-6281,2022-05-05,Pork - Ground,81
+607-36-2580,2022-05-09,Spice - Onion Powder Granulated,93
+496-86-7826,2022-05-13,Beer - Steamwhistle,77
+152-67-5667,2022-05-09,Nantucket - Carrot Orange,83
+859-02-1275,2022-05-11,Wine - Lamancha Do Crianza,2
+672-44-2862,2022-05-06,Syrup - Monin - Granny Smith,39
+807-42-4205,2022-05-14,"Tart Shells - Savory, 4",46
+105-81-9228,2022-05-10,Longos - Lasagna Veg,8
+397-43-0439,2022-05-08,Soup - Campbells Broccoli,46
+415-41-6535,2022-05-14,Wine - Lamancha Do Crianza,52
+310-16-0975,2022-05-12,"Tart Shells - Barquettes, Savory",50
+876-83-7939,2022-05-03,Veal - Ground,3
+756-10-6485,2022-05-14,Scallops - In Shell,48
+586-94-8119,2022-05-02,"Soup - Campbells, Chix Gumbo",54
+478-01-4019,2022-05-03,Garbage Bags - Clear,69
+509-93-1742,2022-05-05,Sprouts Dikon,88
+717-35-2849,2022-05-06,Mcguinness - Blue Curacao,45
+829-14-2601,2022-05-04,Garbag Bags - Black,14
+556-20-3500,2022-05-01,Wine - Magnotta - Belpaese,62
+210-38-0384,2022-05-04,Onion Powder,43
+167-81-0665,2022-05-14,Chick Peas - Canned,56
+406-09-0584,2022-05-09,Butcher Twine 4r,11
+550-41-2024,2022-05-03,Cheese - Mascarpone,98
+655-20-6239,2022-05-12,Bacardi Breezer - Strawberry,80
+672-88-5268,2022-05-10,Beef - Tenderloin,20
+266-98-2498,2022-05-14,"Coke - Diet, 355 Ml",89
+508-65-3015,2022-05-05,Napkin Colour,11
+476-73-4730,2022-05-10,"Crab - Dungeness, Whole, live",19
+828-02-9574,2022-05-02,"Beef - Rib Roast, Capless",18
+522-45-7922,2022-05-01,Pastry - Apple Large,79
+241-71-1496,2022-05-14,Wood Chips - Regular,93
+455-16-8518,2022-05-13,"Chocolate - Pistoles, White",25
+327-94-5649,2022-05-11,Bread Roll Foccacia,9
+449-58-2829,2022-05-13,Savory,32
+670-62-9981,2022-05-14,Tofu - Firm,40
+249-42-2646,2022-05-11,Pail With Metal Handle 16l White,98
+472-50-3024,2022-05-04,Yucca,58
+634-65-2020,2022-05-06,Rice - Sushi,94
+284-03-1624,2022-05-11,"Rice Pilaf, Dry,package",14
+817-22-8447,2022-05-08,Island Oasis - Magarita Mix,31
+442-98-0772,2022-05-02,Chocolate Bar - Reese Pieces,42
+616-70-0072,2022-05-14,Wine - Rubyport,22
+828-09-8298,2022-05-07,Wine - Barossa Valley Estate,88
+287-57-8078,2022-05-09,Mix - Cocktail Strawberry Daiquiri,77
+544-61-6727,2022-05-06,Coffee - Frthy Coffee Crisp,50
+728-25-7137,2022-05-10,Wine - Bouchard La Vignee Pinot,98
+349-83-9637,2022-05-11,Cookie Dough - Chocolate Chip,71
+821-99-9026,2022-05-09,Crab Brie In Phyllo,19
+164-71-3360,2022-05-06,"Asparagus - Green, Fresh",34
+389-38-6726,2022-05-09,Compound - Mocha,81
+539-65-0508,2022-05-10,Cups 10oz Trans,54
+767-39-4748,2022-05-01,"Club Soda - Schweppes, 355 Ml",61
+777-04-4251,2022-05-13,Cookies Oatmeal Raisin,23
+219-20-0425,2022-05-01,Mushroom - Chanterelle Frozen,78
+549-10-3867,2022-05-06,"Veal - Chops, Split, Frenched",69
+567-20-2116,2022-05-03,Marjoram - Fresh,76
+289-22-9542,2022-05-01,Wine - Zonnebloem Pinotage,86
+253-95-5317,2022-05-12,Cherries - Fresh,56
+584-43-1620,2022-05-06,Container - Clear 32 Oz,56
+716-36-6850,2022-05-08,Wine - Maipo Valle Cabernet,75
+813-77-0476,2022-05-10,Sugar - Splenda Sweetener,33
+314-11-6220,2022-05-08,Jolt Cola,92
+334-69-8895,2022-05-10,Neckerchief Blck,14
+852-34-5186,2022-05-03,Brandy - Bar,9
+364-72-0001,2022-05-10,Pork Casing,23
+616-34-4025,2022-05-13,Pork - Ham Hocks - Smoked,49
+427-24-9086,2022-05-10,"Pepper - Green, Chili",53
+504-45-1414,2022-05-06,Grand Marnier,66
+217-99-6764,2022-05-10,Kahlua,90
+623-75-8503,2022-05-01,Appetizer - Sausage Rolls,89
+129-96-3522,2022-05-02,Cardamon Ground,31
+279-29-0235,2022-05-09,Wine - Sogrape Mateus Rose,1
+404-96-7707,2022-05-09,Water Chestnut - Canned,36
+128-25-0081,2022-05-08,"Tendrils - Baby Pea, Organic",46
+330-05-3900,2022-05-12,Truffle Shells - Semi - Sweet,82
+825-12-0062,2022-05-10,Sauce - Chili,97
+432-03-8081,2022-05-14,Figs,100
+591-88-3059,2022-05-06,Cheese - St. Paulin,18
+555-79-9605,2022-05-03,Chocolate - Chips Compound,90
+288-08-5755,2022-05-03,Pomegranates,98
+564-58-3529,2022-05-02,Canada Dry,94
+364-50-1177,2022-05-08,Flavouring Vanilla Artificial,85
+186-63-4550,2022-05-06,Baking Powder,44
+214-31-3523,2022-05-03,Muffin Mix - Lemon Cranberry,81
+549-53-5781,2022-05-08,Eggplant - Regular,50
+163-57-0196,2022-05-08,Rice - Wild,75
+560-85-6778,2022-05-06,Cheese - Ricotta,81
+451-92-9125,2022-05-02,Salt - Celery,79
+856-07-6950,2022-05-03,"Pasta - Bauletti, Chicken White",85
+835-28-7625,2022-05-09,Danishes - Mini Cheese,58
+480-02-4975,2022-05-04,Wine - German Riesling,23
+506-18-7748,2022-05-13,"Noodles - Cellophane, Thin",99
+802-62-4428,2022-05-13,"Noodles - Cellophane, Thin",10
+686-45-1613,2022-05-04,V8 Pet,5
+518-62-2813,2022-05-14,Broom And Brush Rack Black,21
+250-86-1113,2022-05-14,Yogurt - Assorted Pack,62
+714-92-4873,2022-05-13,Bread - Raisin,22
+657-27-4998,2022-05-02,Urban Zen Drinks,89
+808-51-1420,2022-05-11,Cleaner - Lime Away,49
+751-39-0142,2022-05-08,Wine - Chardonnay South,27
+692-13-9677,2022-05-03,Shiro Miso,82
+558-41-3999,2022-05-03,Juice - Lagoon Mango,81
+718-32-0438,2022-05-14,Oneshot Automatic Soap System,3
+457-21-6737,2022-05-03,"Artichoke - Hearts, Canned",49
+281-50-9366,2022-05-03,Vol Au Vents,79
+895-52-3200,2022-05-08,Bread - Assorted Rolls,9
+152-22-5702,2022-05-11,Cabbage - Savoy,70
+279-27-7346,2022-05-06,Juice - Prune,75
+665-19-5654,2022-05-02,Lady Fingers,66
+644-89-7805,2022-05-01,Table Cloth 53x53 White,35
+513-10-0663,2022-05-08,"Water - Mineral, Natural",45
+253-94-7705,2022-05-08,"Soup - Canadian Pea, Dry Mix",35
+139-15-9795,2022-05-02,Papadam,91
+547-38-0102,2022-05-03,Rabbit - Legs,67
+207-29-5996,2022-05-02,Leeks - Large,43
+827-50-7326,2022-05-02,Bar Bran Honey Nut,53
+210-54-3099,2022-05-08,Rootbeer,87
